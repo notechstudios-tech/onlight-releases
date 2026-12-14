@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K5JTJHEZ1L"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    // Consent Mode: no ad features anywhere; analytics needs opt-in in UK/EU/EEA/CH
+    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+    gtag('consent', 'default', { analytics_storage: 'denied', wait_for_update: 500, region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'] });
+    try { var c = localStorage.getItem('nt_consent'); if (c === 'granted' || c === 'denied') gtag('consent', 'update', { analytics_storage: c }); } catch (e) {}
+    gtag('js', new Date());
+    gtag('config', 'G-K5JTJHEZ1L');
+    // Named events for download / store / donate clicks
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]');
+      if (!a) return;
+      var url = a.href, m;
+      if (/obtainium/.test(url)) {
+        m = url.match(/github\.com\/[^\/]+\/([^\/]+)-releases/);
+        gtag('event', 'store_click', { app: m ? m[1] : '', store: 'obtainium', link_url: url });
+      } else if ((m = url.match(/github\.com\/[^\/]+\/([^\/]+)-releases\/releases\/.*\/download\/([^\/?#]+)/))) {
+        gtag('event', 'download', { app: m[1], file: m[2], store: 'github', link_url: url });
+      } else if ((m = url.match(/([a-z0-9-]+)\.itch\.io\/([^\/?#]+)/))) {
+        gtag('event', 'store_click', { app: m[2], store: 'itch.io', link_url: url });
+      } else if (/ko-fi\.com/.test(url)) {
+        gtag('event', 'donate_click', { store: 'ko-fi', link_url: url });
+      }
+    });
+  </script>
+  <script src="/consent.js" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Onlight Help &amp; Guides — NoTech Studios</title>
+  <meta name="description" content="Guides for Onlight, the free voice-controlled Android flashlight: all voice commands, and sending Morse code with your flashlight.">
+  <link rel="canonical" href="https://www.notechstudios.com/onlight-releases/guides/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Onlight Help &amp; Guides — NoTech Studios">
+  <meta property="og:description" content="Guides for Onlight, the free voice-controlled Android flashlight: all voice commands, and sending Morse code with your flashlight.">
+  <meta property="og:url" content="https://www.notechstudios.com/onlight-releases/guides/">
+  <meta property="og:image" content="https://www.notechstudios.com/onlight-releases/Onlight_icon.png">
+  <link rel="stylesheet" href="guide.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "NoTech Studios",
+          "item": "https://www.notechstudios.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Onlight",
+          "item": "https://www.notechstudios.com/onlight-releases/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Guides"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+<nav class="site-nav"><a href="https://www.notechstudios.com/">NoTech Studios</a> › <a href="https://www.notechstudios.com/onlight-releases/">Onlight</a> › Guides</nav>
+
+<header>
+  <img src="../Onlight_icon.png" alt="Onlight icon">
+  <div><a class="name" href="https://www.notechstudios.com/onlight-releases/">Onlight</a><span class="sub">Help &amp; Guides</span></div>
+</header>
+
+<main>
+  <h1>Onlight Help &amp; Guides</h1>
+  <p class="lead">Step-by-step help for getting the most out of Onlight.</p>
+
+  <ul class="guide-list">
+    <li><a href="voice-commands/"><strong>Onlight Voice Commands: Control Your Flashlight Hands-Free</strong><span>Every voice command: on and off, strobe speed, effects, front or back light, and how to stop listening.</span></a></li>
+    <li><a href="morse-code-flashlight/"><strong>How to Send Morse Code with Your Phone&#x27;s Flashlight</strong><span>Say a word and your flashlight sends it in Morse code, with a Morse chart and signalling tips.</span></a></li>
+  </ul>
+
+  <p>Looking for something else? See the full list of features in Onlight's <a href="https://www.notechstudios.com/onlight-releases/#technical-details">technical details</a>, or get in touch at <a href="mailto:notechstudios@gmail.com">notechstudios@gmail.com</a>.</p>
+</main>
+
+<footer>
+  &copy; 2026 NoTech Studios &nbsp;·&nbsp; <a href="https://www.notechstudios.com/privacy/">Privacy Policy</a>
+</footer>
+
+</body>
+</html>

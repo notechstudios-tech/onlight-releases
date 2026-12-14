@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K5JTJHEZ1L"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    // Consent Mode: no ad features anywhere; analytics needs opt-in in UK/EU/EEA/CH
+    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+    gtag('consent', 'default', { analytics_storage: 'denied', wait_for_update: 500, region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'] });
+    try { var c = localStorage.getItem('nt_consent'); if (c === 'granted' || c === 'denied') gtag('consent', 'update', { analytics_storage: c }); } catch (e) {}
+    gtag('js', new Date());
+    gtag('config', 'G-K5JTJHEZ1L');
+    // Named events for download / store / donate clicks
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]');
+      if (!a) return;
+      var url = a.href, m;
+      if (/obtainium/.test(url)) {
+        m = url.match(/github\.com\/[^\/]+\/([^\/]+)-releases/);
+        gtag('event', 'store_click', { app: m ? m[1] : '', store: 'obtainium', link_url: url });
+      } else if ((m = url.match(/github\.com\/[^\/]+\/([^\/]+)-releases\/releases\/.*\/download\/([^\/?#]+)/))) {
+        gtag('event', 'download', { app: m[1], file: m[2], store: 'github', link_url: url });
+      } else if ((m = url.match(/([a-z0-9-]+)\.itch\.io\/([^\/?#]+)/))) {
+        gtag('event', 'store_click', { app: m[2], store: 'itch.io', link_url: url });
+      } else if (/ko-fi\.com/.test(url)) {
+        gtag('event', 'donate_click', { store: 'ko-fi', link_url: url });
+      }
+    });
+  </script>
+  <script src="/consent.js" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Send Morse Code with Your Phone&#x27;s Flashlight — Onlight Guide</title>
+  <meta name="description" content="Flash Morse code with your Android phone&#x27;s flashlight: say a word or phrase and the free Onlight app flashes it in Morse, showing each dot and dash. Includes a Morse code chart.">
+  <link rel="canonical" href="https://www.notechstudios.com/onlight-releases/guides/morse-code-flashlight/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How to Send Morse Code with Your Phone&#x27;s Flashlight — Onlight Guide">
+  <meta property="og:description" content="Flash Morse code with your Android phone&#x27;s flashlight: say a word or phrase and the free Onlight app flashes it in Morse, showing each dot and dash. Includes a Morse code chart.">
+  <meta property="og:url" content="https://www.notechstudios.com/onlight-releases/guides/morse-code-flashlight/">
+  <meta property="og:image" content="https://www.notechstudios.com/onlight-releases/Onlight_icon.png">
+  <link rel="stylesheet" href="../guide.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "How to Send Morse Code with Your Phone's Flashlight",
+      "description": "Flash Morse code with your Android phone's flashlight: say a word or phrase and the free Onlight app flashes it in Morse, showing each dot and dash. Includes a Morse code chart.",
+      "dateModified": "2026-12-13",
+      "author": {
+        "@type": "Organization",
+        "name": "NoTech Studios",
+        "url": "https://www.notechstudios.com/"
+      },
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "Onlight",
+        "operatingSystem": "Android",
+        "url": "https://www.notechstudios.com/onlight-releases/"
+      },
+      "mainEntityOfPage": "https://www.notechstudios.com/onlight-releases/guides/morse-code-flashlight/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "NoTech Studios",
+          "item": "https://www.notechstudios.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Onlight",
+          "item": "https://www.notechstudios.com/onlight-releases/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Guides",
+          "item": "https://www.notechstudios.com/onlight-releases/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Morse code flashlight"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+<nav class="site-nav"><a href="https://www.notechstudios.com/">NoTech Studios</a> › <a href="https://www.notechstudios.com/onlight-releases/">Onlight</a> › <a href="https://www.notechstudios.com/onlight-releases/guides/">Guides</a></nav>
+
+<header>
+  <img src="../../Onlight_icon.png" alt="Onlight icon">
+  <div><a class="name" href="https://www.notechstudios.com/onlight-releases/">Onlight</a><span class="sub">Help &amp; Guides</span></div>
+</header>
+
+<main>
+  <h1>How to Send Morse Code with Your Phone's Flashlight</h1>
+  <p class="lead">With Onlight, a free Android flashlight app, you just say a word or phrase and the light flashes it in Morse code, showing each dot and dash on screen as it goes.</p>
+  <p class="meta">Updated December 13, 2026 · Onlight 1.0.0</p>
+
+  <h2>Step by step</h2>
+  <ol class="steps">
+    <li><strong>Install Onlight</strong> from the <a href="https://www.notechstudios.com/onlight-releases/">Onlight page</a>. It's free, with no ads.</li>
+    <li><strong>Tap <span class="ui">Enable Voice</span></strong> and allow the microphone. Morse uses your voice, so the Morse option only appears once voice is on.</li>
+    <li><strong>Pick <span class="ui">Morse code</span></strong> in the effects menu (or say "morse").</li>
+    <li><strong>Turn the light <span class="ui">ON</span>.</strong></li>
+    <li><strong>Say your message,</strong> for example "help" or "all good", then pause. After about a second of silence, Onlight flashes it word by word in Morse, and shows the current word with its dots and dashes lighting up.</li>
+  </ol>
+
+  <a class="cta" href="https://www.notechstudios.com/onlight-releases/">Get Onlight, free</a>
+
+  <h2>Which light to use</h2>
+  <ul>
+    <li><strong>Back:</strong> the camera flash, the brightest and best for signalling at a distance or outdoors.</li>
+    <li><strong>Front:</strong> the screen flashes white, useful when the person is in front of you.</li>
+    <li><strong>Front and Back:</strong> both at once.</li>
+  </ul>
+
+  <h2>Speed and timing</h2>
+  <p>Onlight flashes with a 150-millisecond unit, roughly 8 words per minute: slow enough for someone to read by eye.</p>
+  <ul>
+    <li>Dot: 1 unit on</li>
+    <li>Dash: 3 units on</li>
+    <li>Between dots and dashes: 1 unit off · between letters: 2 units · between words: 6 units (slightly shorter than the textbook 3 and 7)</li>
+  </ul>
+
+  <h2>Morse code chart</h2>
+  <p>Onlight supports the letters A–Z and the numbers 0–9. Other characters are skipped.</p>
+  <table class="morse">
+    <tr><td>A ·−</td><td>B −···</td><td>C −·−·</td><td>D −··</td></tr>
+    <tr><td>E ·</td><td>F ··−·</td><td>G −−·</td><td>H ····</td></tr>
+    <tr><td>I ··</td><td>J ·−−−</td><td>K −·−</td><td>L ·−··</td></tr>
+    <tr><td>M −−</td><td>N −·</td><td>O −−−</td><td>P ·−−·</td></tr>
+    <tr><td>Q −−·−</td><td>R ·−·</td><td>S ···</td><td>T −</td></tr>
+    <tr><td>U ··−</td><td>V ···−</td><td>W ·−−</td><td>X −··−</td></tr>
+    <tr><td>Y −·−−</td><td>Z −−··</td><td>0 −−−−−</td><td>1 ·−−−−</td></tr>
+    <tr><td>2 ··−−−</td><td>3 ···−−</td><td>4 ····−</td><td>5 ·····</td></tr>
+    <tr><td>6 −····</td><td>7 −−···</td><td>8 −−−··</td><td>9 −−−−·</td></tr>
+  </table>
+
+  <h2>Tips</h2>
+  <ul>
+    <li><strong>SOS</strong> is · · · − − − · · · (three short, three long, three short). Just say "SOS".</li>
+    <li>Words like "on" and "off" are also voice commands, so they switch the light rather than being flashed. Avoid them in your message.</li>
+    <li>Keep messages short: each word takes a few seconds to flash.</li>
+    <li>Onlight is a fun and handy signalling tool, but don't rely on it as your only way to call for help in an emergency.</li>
+  </ul>
+
+  <h2>Privacy</h2>
+  <p>Onlight has no internet access and never records or stores what you say. See the <a href="../voice-commands/">voice commands guide</a> and our <a href="https://www.notechstudios.com/privacy/">privacy policy</a>.</p>
+
+  <h2>More Onlight guides</h2>
+  <ul>
+    <li><a href="../voice-commands/">Onlight Voice Commands: Control Your Flashlight Hands-Free</a></li>
+  </ul>
+  <p>See all <a href="https://www.notechstudios.com/onlight-releases/guides/">Onlight Help &amp; Guides</a>, or the full feature list in Onlight's <a href="https://www.notechstudios.com/onlight-releases/#technical-details">technical details</a>.</p>
+</main>
+
+<footer>
+  &copy; 2026 NoTech Studios &nbsp;·&nbsp; <a href="https://www.notechstudios.com/privacy/">Privacy Policy</a>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K5JTJHEZ1L"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    // Consent Mode: no ad features anywhere; analytics needs opt-in in UK/EU/EEA/CH
+    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+    gtag('consent', 'default', { analytics_storage: 'denied', wait_for_update: 500, region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'] });
+    try { var c = localStorage.getItem('nt_consent'); if (c === 'granted' || c === 'denied') gtag('consent', 'update', { analytics_storage: c }); } catch (e) {}
+    gtag('js', new Date());
+    gtag('config', 'G-K5JTJHEZ1L');
+    // Named events for download / store / donate clicks
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]');
+      if (!a) return;
+      var url = a.href, m;
+      if (/obtainium/.test(url)) {
+        m = url.match(/github\.com\/[^\/]+\/([^\/]+)-releases/);
+        gtag('event', 'store_click', { app: m ? m[1] : '', store: 'obtainium', link_url: url });
+      } else if ((m = url.match(/github\.com\/[^\/]+\/([^\/]+)-releases\/releases\/.*\/download\/([^\/?#]+)/))) {
+        gtag('event', 'download', { app: m[1], file: m[2], store: 'github', link_url: url });
+      } else if ((m = url.match(/([a-z0-9-]+)\.itch\.io\/([^\/?#]+)/))) {
+        gtag('event', 'store_click', { app: m[2], store: 'itch.io', link_url: url });
+      } else if (/ko-fi\.com/.test(url)) {
+        gtag('event', 'donate_click', { store: 'ko-fi', link_url: url });
+      }
+    });
+  </script>
+  <script src="/consent.js" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Onlight Voice Commands: Control Your Flashlight Hands-Free — Onlight Guide</title>
+  <meta name="description" content="The full list of Onlight voice commands: turn your Android flashlight on and off, set the strobe speed, switch effects and choose the front or back light, hands-free.">
+  <link rel="canonical" href="https://www.notechstudios.com/onlight-releases/guides/voice-commands/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Onlight Voice Commands: Control Your Flashlight Hands-Free — Onlight Guide">
+  <meta property="og:description" content="The full list of Onlight voice commands: turn your Android flashlight on and off, set the strobe speed, switch effects and choose the front or back light, hands-free.">
+  <meta property="og:url" content="https://www.notechstudios.com/onlight-releases/guides/voice-commands/">
+  <meta property="og:image" content="https://www.notechstudios.com/onlight-releases/Onlight_icon.png">
+  <link rel="stylesheet" href="../guide.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Onlight Voice Commands: Control Your Flashlight Hands-Free",
+      "description": "The full list of Onlight voice commands: turn your Android flashlight on and off, set the strobe speed, switch effects and choose the front or back light, hands-free.",
+      "dateModified": "2026-12-13",
+      "author": {
+        "@type": "Organization",
+        "name": "NoTech Studios",
+        "url": "https://www.notechstudios.com/"
+      },
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "Onlight",
+        "operatingSystem": "Android",
+        "url": "https://www.notechstudios.com/onlight-releases/"
+      },
+      "mainEntityOfPage": "https://www.notechstudios.com/onlight-releases/guides/voice-commands/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "NoTech Studios",
+          "item": "https://www.notechstudios.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Onlight",
+          "item": "https://www.notechstudios.com/onlight-releases/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Guides",
+          "item": "https://www.notechstudios.com/onlight-releases/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Voice commands"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+<nav class="site-nav"><a href="https://www.notechstudios.com/">NoTech Studios</a> › <a href="https://www.notechstudios.com/onlight-releases/">Onlight</a> › <a href="https://www.notechstudios.com/onlight-releases/guides/">Guides</a></nav>
+
+<header>
+  <img src="../../Onlight_icon.png" alt="Onlight icon">
+  <div><a class="name" href="https://www.notechstudios.com/onlight-releases/">Onlight</a><span class="sub">Help &amp; Guides</span></div>
+</header>
+
+<main>
+  <h1>Onlight Voice Commands</h1>
+  <p class="lead">Onlight is a free Android flashlight you can control with your voice. Say "on" or "off", set the strobe speed, switch effects or pick the light, all without touching your phone.</p>
+  <p class="meta">Updated December 13, 2026 · Onlight 1.0.0</p>
+
+  <h2>Turn on voice control</h2>
+  <ol class="steps">
+    <li><strong>Install Onlight.</strong> It's free, with no ads. Download it from the <a href="https://www.notechstudios.com/onlight-releases/">Onlight page</a>.</li>
+    <li><strong>Tap <span class="ui">Enable Voice</span></strong> and allow the microphone. The button changes to <span class="ui">Voice On</span>.</li>
+    <li><strong>Speak a command.</strong> Onlight keeps listening while voice control is on, so you can give one command after another.</li>
+  </ol>
+
+  <a class="cta" href="https://www.notechstudios.com/onlight-releases/">Get Onlight, free</a>
+
+  <h2>All commands</h2>
+  <table>
+    <tr><th>Say</th><th>What it does</th></tr>
+    <tr><td>"on" (or "turn on")</td><td>Turns the light on</td></tr>
+    <tr><td>"off" (or "turn off")</td><td>Turns the light off</td></tr>
+    <tr><td>"strobe"</td><td>Switches to the strobe effect</td></tr>
+    <tr><td>"strobe 5", "set to 3 hertz", "2.5 hertz"</td><td>Sets the strobe speed, from 0 to 10 flashes per second</td></tr>
+    <tr><td>"speech"</td><td>Switches to voice sync: the light flashes along as you talk</td></tr>
+    <tr><td>"morse"</td><td>Switches to Morse code: what you say next is flashed in Morse (<a href="../morse-code-flashlight/">how it works</a>)</td></tr>
+    <tr><td>"no effect"</td><td>Back to a steady light</td></tr>
+    <tr><td>"back"</td><td>Uses the camera flash on the back</td></tr>
+    <tr><td>"front"</td><td>Uses the screen as a bright white light</td></tr>
+    <tr><td>"both"</td><td>Uses the flash and the screen together</td></tr>
+    <tr><td>"voice off" or "stop listening"</td><td>Turns voice control off</td></tr>
+  </table>
+  <p>Commands can be part of a longer sentence, such as "please turn it on". Give one command at a time: in a sentence with two, like "strobe on", Onlight acts on just one of them.</p>
+
+  <h2>Tips</h2>
+  <ul>
+    <li><strong>Speak clearly and close to the phone</strong>, especially in noisy places.</li>
+    <li><strong>The screen stays on</strong> while the light is on, so Onlight keeps listening.</li>
+    <li>In <strong>Morse</strong> and <strong>speech</strong> modes, words like "on" and "off" are still understood as commands, so avoid them in what you want flashed.</li>
+    <li>Onlight remembers your light, effect, strobe speed and voice setting for next time.</li>
+  </ul>
+
+  <h2>Privacy</h2>
+  <p>Onlight has no internet access and never records or stores what you say. It uses your phone's built-in speech recognition and asks for it to run on the device. Depending on your phone, the speech service (often Google's) may still process audio online. See our <a href="https://www.notechstudios.com/privacy/">privacy policy</a>.</p>
+
+  <h2>Troubleshooting</h2>
+  <h3>Onlight doesn't react to my voice</h3>
+  <ul>
+    <li>Check that the button says <span class="ui">Voice On</span>, and that Onlight is allowed to use the microphone (Android Settings → Apps → Onlight → Permissions).</li>
+    <li>Make sure your phone has a speech recognition service, such as Google's speech services, installed and enabled.</li>
+    <li>For on-device recognition, download your language's offline speech pack in the phone's voice or language settings, if your phone offers one.</li>
+  </ul>
+
+  <h2>More Onlight guides</h2>
+  <ul>
+    <li><a href="../morse-code-flashlight/">How to Send Morse Code with Your Phone&#x27;s Flashlight</a></li>
+  </ul>
+  <p>See all <a href="https://www.notechstudios.com/onlight-releases/guides/">Onlight Help &amp; Guides</a>, or the full feature list in Onlight's <a href="https://www.notechstudios.com/onlight-releases/#technical-details">technical details</a>.</p>
+</main>
+
+<footer>
+  &copy; 2026 NoTech Studios &nbsp;·&nbsp; <a href="https://www.notechstudios.com/privacy/">Privacy Policy</a>
+</footer>
+
+</body>
+</html>

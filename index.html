@@ -33,12 +33,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Onlight — Free Android Flashlight App by NoTech Studios</title>
-  <meta name="description" content="Onlight is a free Android flashlight app with voice commands, strobe effects, speech output, and morse code. No ads. Download the free APK." />
+  <meta name="description" content="Onlight is a free Android flashlight app with voice commands, strobe effects, voice sync and Morse code. No ads. Download the free APK." />
   <link rel="canonical" href="https://www.notechstudios.com/onlight-releases/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.notechstudios.com/onlight-releases/" />
   <meta property="og:title" content="Onlight — Free Android Flashlight App by NoTech Studios" />
-  <meta property="og:description" content="Onlight is a free Android flashlight app with voice commands, strobe effects, speech output, and morse code. No ads. Download the free APK." />
+  <meta property="og:description" content="Onlight is a free Android flashlight app with voice commands, strobe effects, voice sync and Morse code. No ads. Download the free APK." />
   <meta property="og:image" content="https://www.notechstudios.com/onlight-releases/screenshot1.png" />
   <script type="application/ld+json">
   {
@@ -57,7 +57,16 @@
       "name": "NoTech Studios",
       "url": "https://www.notechstudios.com/"
     },
-    "description": "A free Android flashlight app with voice commands, strobe effects, speech output, and morse code.",
+    "description": "A free Android flashlight app with voice commands, strobe effects, voice sync and Morse code.",
+    "featureList": [
+      "Voice-controlled flashlight",
+      "Hands-free on and off by voice",
+      "Strobe up to 10 Hz",
+      "Voice sync: flashes as you talk",
+      "Morse code flashlight from speech",
+      "Front screen light, back flash or both",
+      "No internet access, no ads"
+    ],
     "url": "https://www.notechstudios.com/onlight-releases/",
     "image": "https://www.notechstudios.com/onlight-releases/screenshot1.png"
   }
@@ -73,6 +82,8 @@
     }
 
     .site-nav {
+      display: flex;
+      justify-content: space-between;
       padding: 12px 32px;
       border-bottom: 1px solid #1a1a1a;
     }
@@ -214,6 +225,55 @@
       .screenshot-grid { grid-template-columns: 1fr; }
     }
 
+    .specs {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 0 24px 60px;
+    }
+
+    .specs h2 {
+      font-size: 1.4rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .specs-intro {
+      color: #888;
+      font-size: 0.9rem;
+      margin-bottom: 8px;
+    }
+
+    .specs h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin: 22px 0 8px;
+    }
+
+    .specs ul {
+      padding-left: 20px;
+      color: #aaa;
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+
+    .specs li {
+      margin-bottom: 4px;
+    }
+
+    .specs a {
+      color: inherit;
+    }
+
+    .card-link {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 0.85rem;
+      color: #f5c400;
+      text-decoration: none;
+    }
+
+    .card-link:hover { text-decoration: underline; }
+
     .install {
       max-width: 600px;
       margin: 0 auto;
@@ -275,6 +335,7 @@
 
 <nav class="site-nav">
   <a href="https://www.notechstudios.com/">&larr; All NoTech Studios apps</a>
+  <a href="https://www.notechstudios.com/onlight-releases/guides/">Help &amp; Guides</a>
 </nav>
 
 <header>
@@ -287,7 +348,7 @@
 
 <section class="hero">
   <h2>Your flashlight,<br>voice-controlled.</h2>
-  <p>Onlight is a free Android flashlight app with voice commands, strobe effects, speech, and morse code.</p>
+  <p>Onlight is a free Android flashlight app with voice commands, strobe effects, voice sync and Morse code.</p>
   <a class="download-btn" href="https://github.com/notechstudios-tech/onlight-releases/releases/latest/download/app-release.apk">
     Download
 </a>
@@ -301,22 +362,34 @@
   <div class="feature">
     <div class="icon">&#127897;</div>
     <h3>Voice Control</h3>
-    <p>Say "turn on" or "turn off" to control the flashlight hands-free.</p>
+    <p>Say "on" or "off" to control the light hands-free, or change effects and strobe speed by voice.</p>
+    <a class="card-link" href="https://www.notechstudios.com/onlight-releases/guides/voice-commands/">All voice commands &rarr;</a>
   </div>
   <div class="feature">
     <div class="icon">&#9889;</div>
     <h3>Strobe Effect</h3>
-    <p>Adjustable strobe frequency — control it by voice or slider.</p>
+    <p>Flash up to 10 times a second. Set the speed with the slider or just say "strobe 5".</p>
   </div>
   <div class="feature">
     <div class="icon">&#128483;</div>
-    <h3>Speech</h3>
-    <p>Type any text and the app reads it aloud.</p>
+    <h3>Voice Sync</h3>
+    <p>Choose the Speech effect and the light flashes along as you talk.</p>
   </div>
   <div class="feature">
     <div class="icon">&#9642;&#9643;</div>
     <h3>Morse Code</h3>
-    <p>Flash any message in morse code with live symbol display.</p>
+    <p>Say a word or phrase and Onlight flashes it in Morse code, showing each dot and dash as it goes.</p>
+    <a class="card-link" href="https://www.notechstudios.com/onlight-releases/guides/morse-code-flashlight/">How to send Morse code &rarr;</a>
+  </div>
+  <div class="feature">
+    <div class="icon">&#128294;</div>
+    <h3>Front, Back or Both</h3>
+    <p>Use the camera flash, a bright white screen, or both at once.</p>
+  </div>
+  <div class="feature">
+    <div class="icon">&#128274;</div>
+    <h3>Private &amp; Offline</h3>
+    <p>Onlight has no internet access and never records what you say.</p>
   </div>
 </section>
 
@@ -336,6 +409,53 @@
     <li>Open the downloaded APK file and tap <strong>Install</strong>.</li>
     <li>Launch <strong>Onlight</strong> from your app drawer.</li>
   </ol>
+</section>
+
+<section class="specs" id="guides">
+  <h2>Help &amp; Guides</h2>
+  <ul>
+    <li><a href="https://www.notechstudios.com/onlight-releases/guides/voice-commands/">Onlight Voice Commands: Control Your Flashlight Hands-Free</a></li>
+    <li><a href="https://www.notechstudios.com/onlight-releases/guides/morse-code-flashlight/">How to Send Morse Code with Your Phone&#x27;s Flashlight</a></li>
+    <li><a href="https://www.notechstudios.com/onlight-releases/guides/">All Onlight guides</a></li>
+  </ul>
+</section>
+
+<section class="specs" id="technical-details">
+  <h2>Technical details</h2>
+  <p class="specs-intro">Everything Onlight does, for the curious.</p>
+  <h3>Light</h3>
+  <ul>
+    <li>Back: the camera flash (torch)</li>
+    <li>Front: the screen turns white at full brightness</li>
+    <li>Front and Back: both together</li>
+    <li>The screen stays on while the light is on</li>
+  </ul>
+  <h3>Effects</h3>
+  <ul>
+    <li>Strobe: 0 to 10 flashes per second in 0.5 Hz steps, by slider or voice</li>
+    <li>Speech (voice sync): the light is on while you speak and goes off after a short silence</li>
+    <li>Morse code: flashes what you say, word by word, after a short pause; letters A&ndash;Z and digits 0&ndash;9; 150 ms unit (about 8 words per minute) with a live dot-and-dash display</li>
+  </ul>
+  <h3>Voice control</h3>
+  <ul>
+    <li>Commands: on, off, strobe, strobe &lt;number&gt;, speech, morse, no effect, front, back, both, voice off / stop listening (<a href="https://www.notechstudios.com/onlight-releases/guides/voice-commands/">full list</a>)</li>
+    <li>Uses the phone's built-in speech recognition, requested to run on the device</li>
+    <li>Keeps listening while voice control is on; speech and Morse effects need voice control</li>
+  </ul>
+  <h3>Settings</h3>
+  <ul>
+    <li>Remembers the light, effect, strobe speed and voice setting</li>
+  </ul>
+  <h3>Requirements</h3>
+  <ul>
+    <li>Android 6.0 or later</li>
+    <li>A camera flash for the back light; a speech recognition service for voice control</li>
+  </ul>
+  <h3>Privacy</h3>
+  <ul>
+    <li>Permissions: camera/flashlight (to switch the flash) and microphone (voice commands only)</li>
+    <li>No internet access, no recordings, no ads, no tracking. See our <a href="https://www.notechstudios.com/privacy/">privacy policy</a></li>
+  </ul>
 </section>
 
 <div class="support">
